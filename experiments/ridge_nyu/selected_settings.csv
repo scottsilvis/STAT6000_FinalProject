@@ -1,0 +1,126 @@
+repeat,fold,rule,lambda,nyu_cutoff
+1,1,Pooled tuning,10.0,0.5
+1,1,Fixed λ = 10,10.0,0.5
+1,1,One-SE tuning,1000.0,0.5
+1,1,NYU-weighted tuning,10.0,0.5
+1,1,NYU cutoff,10.0,0.5085165419838583
+1,2,Pooled tuning,10.0,0.5
+1,2,Fixed λ = 10,10.0,0.5
+1,2,One-SE tuning,100.0,0.5
+1,2,NYU-weighted tuning,31.622776601683793,0.5
+1,2,NYU cutoff,10.0,0.5126026498000001
+1,3,Pooled tuning,0.0031622776601683794,0.5
+1,3,Fixed λ = 10,10.0,0.5
+1,3,One-SE tuning,100.0,0.5
+1,3,NYU-weighted tuning,0.0031622776601683794,0.5
+1,3,NYU cutoff,0.0031622776601683794,0.5936269816694877
+1,4,Pooled tuning,1.0,0.5
+1,4,Fixed λ = 10,10.0,0.5
+1,4,One-SE tuning,100.0,0.5
+1,4,NYU-weighted tuning,0.0031622776601683794,0.5
+1,4,NYU cutoff,1.0,0.5911340135735647
+1,5,Pooled tuning,3.1622776601683795,0.5
+1,5,Fixed λ = 10,10.0,0.5
+1,5,One-SE tuning,316.2277660168379,0.5
+1,5,NYU-weighted tuning,10.0,0.5
+1,5,NYU cutoff,3.1622776601683795,0.49984291385126134
+2,1,Pooled tuning,1.0,0.5
+2,1,Fixed λ = 10,10.0,0.5
+2,1,One-SE tuning,100.0,0.5
+2,1,NYU-weighted tuning,3.1622776601683795,0.5
+2,1,NYU cutoff,1.0,0.4050721036474602
+2,2,Pooled tuning,10.0,0.5
+2,2,Fixed λ = 10,10.0,0.5
+2,2,One-SE tuning,316.2277660168379,0.5
+2,2,NYU-weighted tuning,0.0031622776601683794,0.5
+2,2,NYU cutoff,10.0,0.557470396491677
+2,3,Pooled tuning,10.0,0.5
+2,3,Fixed λ = 10,10.0,0.5
+2,3,One-SE tuning,100.0,0.5
+2,3,NYU-weighted tuning,10.0,0.5
+2,3,NYU cutoff,10.0,0.5084684397730698
+2,4,Pooled tuning,10.0,0.5
+2,4,Fixed λ = 10,10.0,0.5
+2,4,One-SE tuning,100.0,0.5
+2,4,NYU-weighted tuning,3.1622776601683795,0.5
+2,4,NYU cutoff,10.0,0.460382737202786
+2,5,Pooled tuning,0.001,0.5
+2,5,Fixed λ = 10,10.0,0.5
+2,5,One-SE tuning,100.0,0.5
+2,5,NYU-weighted tuning,31.622776601683793,0.5
+2,5,NYU cutoff,0.001,0.49204945992919646
+3,1,Pooled tuning,1.0,0.5
+3,1,Fixed λ = 10,10.0,0.5
+3,1,One-SE tuning,31.622776601683793,0.5
+3,1,NYU-weighted tuning,1.0,0.5
+3,1,NYU cutoff,1.0,0.506382341950323
+3,2,Pooled tuning,0.0031622776601683794,0.5
+3,2,Fixed λ = 10,10.0,0.5
+3,2,One-SE tuning,31.622776601683793,0.5
+3,2,NYU-weighted tuning,0.0031622776601683794,0.5
+3,2,NYU cutoff,0.0031622776601683794,0.6947016659286251
+3,3,Pooled tuning,0.0031622776601683794,0.5
+3,3,Fixed λ = 10,10.0,0.5
+3,3,One-SE tuning,31.622776601683793,0.5
+3,3,NYU-weighted tuning,10.0,0.5
+3,3,NYU cutoff,0.0031622776601683794,0.2964977089405245
+3,4,Pooled tuning,10.0,0.5
+3,4,Fixed λ = 10,10.0,0.5
+3,4,One-SE tuning,1000.0,0.5
+3,4,NYU-weighted tuning,100.0,0.5
+3,4,NYU cutoff,10.0,0.48447212783163734
+3,5,Pooled tuning,10.0,0.5
+3,5,Fixed λ = 10,10.0,0.5
+3,5,One-SE tuning,316.2277660168379,0.5
+3,5,NYU-weighted tuning,100.0,0.5
+3,5,NYU cutoff,10.0,0.45362666048514355
+4,1,Pooled tuning,31.622776601683793,0.5
+4,1,Fixed λ = 10,10.0,0.5
+4,1,One-SE tuning,1000.0,0.5
+4,1,NYU-weighted tuning,31.622776601683793,0.5
+4,1,NYU cutoff,31.622776601683793,0.4683888809905974
+4,2,Pooled tuning,0.31622776601683794,0.5
+4,2,Fixed λ = 10,10.0,0.5
+4,2,One-SE tuning,100.0,0.5
+4,2,NYU-weighted tuning,0.31622776601683794,0.5
+4,2,NYU cutoff,0.31622776601683794,0.4920654134559512
+4,3,Pooled tuning,31.622776601683793,0.5
+4,3,Fixed λ = 10,10.0,0.5
+4,3,One-SE tuning,100.0,0.5
+4,3,NYU-weighted tuning,100.0,0.5
+4,3,NYU cutoff,31.622776601683793,0.46450456262490797
+4,4,Pooled tuning,10.0,0.5
+4,4,Fixed λ = 10,10.0,0.5
+4,4,One-SE tuning,100.0,0.5
+4,4,NYU-weighted tuning,10.0,0.5
+4,4,NYU cutoff,10.0,0.6332520199382801
+4,5,Pooled tuning,0.01,0.5
+4,5,Fixed λ = 10,10.0,0.5
+4,5,One-SE tuning,31.622776601683793,0.5
+4,5,NYU-weighted tuning,0.1,0.5
+4,5,NYU cutoff,0.01,0.6755448721468013
+5,1,Pooled tuning,3.1622776601683795,0.5
+5,1,Fixed λ = 10,10.0,0.5
+5,1,One-SE tuning,1000.0,0.5
+5,1,NYU-weighted tuning,31.622776601683793,0.5
+5,1,NYU cutoff,3.1622776601683795,0.4431833596651502
+5,2,Pooled tuning,3.1622776601683795,0.5
+5,2,Fixed λ = 10,10.0,0.5
+5,2,One-SE tuning,316.2277660168379,0.5
+5,2,NYU-weighted tuning,31.622776601683793,0.5
+5,2,NYU cutoff,3.1622776601683795,0.4747908986069204
+5,3,Pooled tuning,0.03162277660168379,0.5
+5,3,Fixed λ = 10,10.0,0.5
+5,3,One-SE tuning,1.0,0.5
+5,3,NYU-weighted tuning,0.03162277660168379,0.5
+5,3,NYU cutoff,0.03162277660168379,0.28843069151773115
+5,4,Pooled tuning,10.0,0.5
+5,4,Fixed λ = 10,10.0,0.5
+5,4,One-SE tuning,316.2277660168379,0.5
+5,4,NYU-weighted tuning,10.0,0.5
+5,4,NYU cutoff,10.0,0.4941629631373772
+5,5,Pooled tuning,3.1622776601683795,0.5
+5,5,Fixed λ = 10,10.0,0.5
+5,5,One-SE tuning,100.0,0.5
+5,5,NYU-weighted tuning,3.1622776601683795,0.5
+5,5,NYU cutoff,3.1622776601683795,0.588978097969847

@@ -1,0 +1,19 @@
+{
+  "input_sha256": "b0cd60bdb95737e9a1b36f5779bf90362789f3e2ee31c04a587a1993146eb11c",
+  "outer_seeds": [
+    6000,
+    6001,
+    6002,
+    6003,
+    6004
+  ],
+  "python": "3.12.14",
+  "dependencies": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "matplotlib": "3.10.8",
+    "threadpoolctl": "3.6.0"
+  }
+}
