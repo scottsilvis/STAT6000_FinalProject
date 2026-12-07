@@ -102,36 +102,39 @@ class_plot <- ggplot(class_balance,
                      aes(x = site, 
                          y = subjects, 
                          fill = diagnosis)) +
-  geom_col(position = "dodge") +
+  geom_col(position = "dodge", col = "black") +
   labs(title = "Known diagnoses in the labeled training set",
        x = "Site", 
        y = "Number of subjects", 
        fill = "Diagnosis") +
-  theme_minimal()
+  theme_minimal() +
+  scale_fill_manual(values = c("ASD" = "black", "Control" = "white"))
 
 age_plot <- ggplot(subjects, 
                    aes(x = age, 
                        fill = split)) +
   geom_histogram(binwidth = 5, 
-                 boundary = 0, 
-                 color = "white") +
+                 position = "dodge", 
+                 color = "black") +
   facet_wrap(~site) +
   labs(title = "Age distributions by study site",
        x = "Age (years)", 
        y = "Number of subjects", 
        fill = "Dataset") +
-  theme_minimal()
+  theme_minimal() +
+  scale_fill_manual(values = c("Test" = "black", "Training" = "white"))  
 
 # Sex codes are left as 1 and 2 until we confirm the labels.
 sex_plot <- ggplot(subjects, 
                    aes(x = site, 
-                       fill = sex_code)) +
-  geom_bar() +
+                       fill = factor(sex_code))) +
+  geom_bar(position = "dodge", color = "black") +
   labs(title = "Sex-code distributions by study site",
        x = "Site", 
        y = "Number of subjects", 
        fill = "Sex code") +
-  theme_minimal()
+  theme_minimal() +
+  scale_fill_manual(values = c("1" = "black", "2" = "white"))    
 
 save_fig(site_plot,  "site_counts.png")
 save_fig(class_plot, "class_balance.png")
